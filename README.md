@@ -21,6 +21,7 @@ Stepframe opens the videos you film on your phone and moves through them one fra
 - Pinch to zoom on a detail
 - Key moments you can name, shown as marks on the timeline
 - Line, arrow, circle, freehand, move and eraser tools, six colours, undo
+- The angle tool, in degrees: knee, elbow, hip, trunk lean
 - Save the annotated frame as an image and share it with your athlete
 - Send to the athlete: every key moment as an annotated image, with a short text of the moments, angles and timer readings, in one share
 - Organise the library by athlete and tag (sport, drill, session), and filter in one tap
@@ -30,7 +31,6 @@ Stepframe opens the videos you film on your phone and moves through them one fra
 ## Pro: one payment, yours to keep
 
 A single in-app purchase, no subscription, unlocks:
-- The angle tool, in degrees: knee, elbow, hip, trunk lean
 - A timer counted in frames from any moment, shown on your exports
 - Two videos side by side or as a ghost overlay, stepping together, with the same drawing tools on each
 - The slow-motion clip in the package you send to your athlete
@@ -44,7 +44,7 @@ No account and no sign-in. Your videos stay on your phone: Stepframe reads only 
 
 ## Availability
 
-[Stepframe on Google Play](https://play.google.com/store/apps/details?id=com.growingpeas.coachvideo&referrer=utm_source%3Dgithub%26utm_campaign%3Dstepframe-about), Android 12 and later. Product page:
+[Stepframe on Google Play](https://play.google.com/store/apps/details?id=com.growingpeas.coachvideo&referrer=utm_source%3Dgithub%26utm_campaign%3Dstepframe-about), Android 10 and later. Product page:
 [growingpeas.dev/stepframe](https://growingpeas.dev/stepframe/?utm_source=github&utm_campaign=stepframe-about). Privacy policy:
 [growingpeas.dev/stepframe/privacy](https://growingpeas.dev/stepframe/privacy).
 
