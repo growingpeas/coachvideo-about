@@ -26,17 +26,17 @@ Stepframe opens the videos you film on your phone and moves through them one fra
 - Send to the athlete: every key moment as an annotated image, with a short text of the moments, angles and timer readings, in one share
 - Organise the library by athlete and tag (sport, drill, session), and filter in one tap
 - Light and dark themes, and layouts made for tablets and foldables
-- One video in the library at a time
+- A timer counted in frames from any moment, shown on your exports
+- As many videos as you like for one athlete
 
 ## Pro: one payment, yours to keep
 
 A single in-app purchase, no subscription, unlocks:
-- A timer counted in frames from any moment, shown on your exports
 - Two videos side by side or as a ghost overlay, stepping together, with the same drawing tools on each
 - The slow-motion clip in the package you send to your athlete
 - MP4 clips with your drawings burned in, at normal speed or in slow motion (0.5x or 0.25x)
 - Playback down to 0.05x, and custom speeds
-- As many videos in the library as you like
+- As many athletes as you like
 
 ## Privacy
 
